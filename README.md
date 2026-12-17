@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Leonardo Novais 👋
 
-<!--
-**LeonardoNovais0327/LeonardoNovais0327** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack & AI Software Engineer based in Belo Horizonte, Brazil. I build production web platforms, event-driven backends, and autonomous AI systems using TypeScript, Python, React/Next.js, and AWS.
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-novais/)
+<!-- Adicione seu e-mail profissional ou portfólio se quiser -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What I've Been Building
+
+- **Autonomous AI & Multi-Channel Agents:** Designed and deployed production AI agents, RAG knowledge bases, multi-LLM microservices, and custom MCP tool servers with HTTP/WebSocket and Instagram integrations.
+- **Multi-Tenant SaaS & Assessment Platforms:** Architected end-to-end web apps with React, TypeScript, Next.js, Node.js, and PostgreSQL—covering RBAC, Better-Auth/Auth.js, AWS Cognito SSO, and embedded Amazon QuickSight analytics.
+- **Event-Driven Backends & Cloud Infra:** Built async pipelines and microservices using FastAPI, Python, Docker, Terraform, and AWS (Lambda, EC2, RDS, SQS, SNS).
+
+---
+
+### Tech Stack
+
+**Languages:** TypeScript · JavaScript · Python · C++ · SQL  
+**Frontend:** React · Next.js  
+**Backend:** Node.js · FastAPI · NestJS · Prisma · SQLAlchemy  
+**Databases:** PostgreSQL · MySQL  
+**Cloud & DevOps:** AWS (Lambda, EC2, RDS, SQS, SNS, Cognito, QuickSight) · Docker · Terraform · Nginx · GitHub Actions  
+**AI & Auth:** Multi-LLM Orchestration · RAG · MCP · Better-Auth · Auth.js  
+
+---
+
+### Background
+
+- **B.Sc. in Computer Science** — PUC Minas (Thesis: fault-tolerant leader election & failure detection for 3D Flying Ad-Hoc Networks)
+- ~5 years of experience shipping full stack and applied AI software across startups, consulting, and independent PJ contracting.
+
+> *Most of my recent production work lives in private client and company repositories. Feel free to reach out on LinkedIn to talk architecture, projects, or engineering roles.*
