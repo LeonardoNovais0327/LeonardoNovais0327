@@ -28,7 +28,7 @@ Full Stack & AI Software Engineer based in Belo Horizonte, Brazil (**EU & Brazil
 
 ### Background
 
-- **B.Sc. in Computer Science** — PUC Minas ([Thesis](https://github.com/LeonardoNovais0327/NOME-DO-REPO-TCC): fault-tolerant leader election & failure detection algorithms for 3D Flying Ad-Hoc Networks in C/SMPL)
+- **B.Sc. in Computer Science** — PUC Minas ([Thesis](https://github.com/LeonardoNovais0327/TCC-DF): fault-tolerant leader election & failure detection algorithms for 3D Flying Ad-Hoc Networks in C/SMPL)
 - 3+ years of experience shipping full-stack and applied AI software across startups, consulting, and independent contracting.
 
 > *Most of my recent production work lives in private client and company repositories. Feel free to reach out on LinkedIn or email to talk architecture, projects, or engineering roles.*
