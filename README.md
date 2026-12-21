@@ -1,15 +1,15 @@
 # Hi, I'm Leonardo Novais 👋
 
-Full Stack & AI Software Engineer based in Belo Horizonte, Brazil. I build production web platforms, event-driven backends, and autonomous AI systems using TypeScript, Python, React/Next.js, and AWS.
+Full Stack & AI Software Engineer based in Belo Horizonte, Brazil (**EU & Brazilian Citizen**). I build production web platforms, event-driven backends, and autonomous AI systems using TypeScript, Python, React/Next.js, and AWS.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-novais/)
-<!-- Adicione seu e-mail profissional ou portfólio se quiser -->
+[![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:leofnovais2703@outlook.com)
 
 ---
 
 ### What I've Been Building
 
-- **Autonomous AI & Multi-Channel Agents:** Designed and deployed production AI agents, RAG knowledge bases, multi-LLM microservices, and custom MCP tool servers with HTTP/WebSocket and Instagram integrations.
+- **Autonomous AI & Multi-Channel Agents:** Designed and deployed production AI agents, RAG knowledge bases, multi-LLM microservices, and custom MCP tool servers with HTTP/WebSocket and Instagram integrations. Check out [`multi-channel-ai-orchestrator`](https://github.com/LeonardoNovais0327/multi-channel-ai-orchestrator).
 - **Multi-Tenant SaaS & Assessment Platforms:** Architected end-to-end web apps with React, TypeScript, Next.js, Node.js, and PostgreSQL—covering RBAC, Better-Auth/Auth.js, AWS Cognito SSO, and embedded Amazon QuickSight analytics.
 - **Event-Driven Backends & Cloud Infra:** Built async pipelines and microservices using FastAPI, Python, Docker, Terraform, and AWS (Lambda, EC2, RDS, SQS, SNS).
 
@@ -29,6 +29,6 @@ Full Stack & AI Software Engineer based in Belo Horizonte, Brazil. I build produ
 ### Background
 
 - **B.Sc. in Computer Science** — PUC Minas (Thesis: fault-tolerant leader election & failure detection for 3D Flying Ad-Hoc Networks)
-- ~5 years of experience shipping full stack and applied AI software across startups, consulting, and independent PJ contracting.
+- 3+ years of experience shipping full-stack and applied AI software across startups, consulting, and independent contracting.
 
-> *Most of my recent production work lives in private client and company repositories. Feel free to reach out on LinkedIn to talk architecture, projects, or engineering roles.*
+> *Most of my recent production work lives in private client and company repositories. Feel free to reach out on LinkedIn or email to talk architecture, projects, or engineering roles.*
